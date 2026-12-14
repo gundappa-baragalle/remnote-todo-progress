@@ -1,17 +1,16 @@
 {
   "manifestVersion": 1,
-  "id": "plugin_template",
-  "name": "Plugin Template",
-  "author": "remnote",
-  "repoUrl": "",
+  "id": "todo-circular-progress",
+  "name": "To-Do Circular Progress",
+  "author": "Gundappa Baragalle",
+  "repoUrl": "https://github.com/gundappa-baragalle/remnote-todo-progress",
   "version": {
-    "major": 0,
+    "major": 1,
     "minor": 0,
-    "patch": 1
+    "patch": 0
   },
-  "theme": [],
-  "enableOnMobile": false,
-  "description": "",
+  "enableOnMobile": true,
+  "description": "Shows a circular progress bar on every bullet and opened document tracking child to-dos done vs total.",
   "requestNative": false,
   "requiredScopes": [
     {

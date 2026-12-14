@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <rect width="128" height="128" rx="28" fill="#0F172A"/>
+  <circle cx="64" cy="64" r="40" stroke="#334155" stroke-width="12"/>
+  <circle
+    cx="64"
+    cy="64"
+    r="40"
+    stroke="#38BDF8"
+    stroke-width="12"
+    stroke-linecap="round"
+    stroke-dasharray="251.327"
+    stroke-dashoffset="62.832"
+    transform="rotate(-90 64 64)"
+  />
+  <path
+    d="M48 65.5L59 76.5L81 53.5"
+    stroke="#10B981"
+    stroke-width="10"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+</svg>
